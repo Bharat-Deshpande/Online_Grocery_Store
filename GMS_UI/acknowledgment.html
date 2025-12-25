@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful</title>
+    <link rel="stylesheet" href="acknowledgment.css">
+</head>
+<body>
+    <div class="acknowledgment-container">
+        <div class="success-icon">✓</div>
+        <div class="success-message">
+            <h2>Customer Registration successful.</h2>
+        </div>
+        
+        <div class="customer-details">
+            <h3>Registration Details</h3>
+            <div class="detail-row">
+                <span class="label">Customer ID:</span>
+                <span class="value" id="customerId"></span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Customer Name:</span>
+                <span class="value" id="customerName"></span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Email:</span>
+                <span class="value" id="email"></span>
+            </div>
+        </div>
+
+        <button class="btn-login" onclick="goToLogin()">Proceed to Login</button>
+    </div>
+
+    <script src="acknowledgment.js"></script>
+</body>
+</html>

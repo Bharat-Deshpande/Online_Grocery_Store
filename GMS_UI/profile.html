@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-brand">Grocery Store</div>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="profile.html" class="nav-link active">My Profile</a></li>
+                <li><a href="cart.html" class="nav-link">Cart <span id="cartCount" class="cart-badge">0</span></a></li>
+                <li><a href="#" onclick="logout()" class="nav-link">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="profile-container">
+            <h2>My Profile</h2>
+            <form id="profileForm" class="profile-form">
+                <div class="form-group">
+                    <label for="customerId">Customer ID:</label>
+                    <input type="text" id="customerId" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName">Customer Name:</label>
+                    <input type="text" id="customerName" maxlength="50" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" maxlength="30" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <textarea id="address" rows="4" maxlength="100" disabled></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactNumber">Contact Number:</label>
+                    <input type="text" id="contactNumber" maxlength="10" disabled>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" id="updateBtn" class="btn-update" onclick="enableEdit()">Update</button>
+                    <button type="submit" id="saveBtn" class="btn-save" style="display: none;">Save</button>
+                    <button type="button" id="cancelBtn" class="btn-cancel" style="display: none;" onclick="cancelEdit()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>
